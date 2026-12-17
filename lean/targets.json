@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-012522-C757-LeviGraphClassificationOfObligatoryTripleSystems",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "07de617605d51f3a66115d8e23fbbef4e61ba8427b22a8b74f2fbbf6bb695d64",
+      "source": {
+        "revision": "4c0768040ee863b4b54fa6acd97a8a9ef96d7f48",
+        "path": "README.md",
+        "sha256": "a07314aa26ff870073101fe873501f15aabb2517f8da183dec62c72936f6eec5",
+        "authors": [
+          "Paul Erdős",
+          "Fred Galvin",
+          "András Hajnal"
+        ],
+        "locator": "Paul Erdős, Fred Galvin and András Hajnal, On set-systems having large chromatic number and not containing prescribed subsystems, Infinite and Finite Sets, vol. I, pp. 425–513 (1975). Section 14, Problem 10, printed p. 498, scan p. 74.",
+        "prior_credit": "Paul Erdős restated the classification question in 1995. Eric Li gives the explicit intrinsic classification and a proof in Theorem 5.7 of the cited 2026 preprint."
+      },
+      "reading": {
+        "en": {
+          "statement": "A finite triple system occurs in every uncountably chromatic triple system if and only if, after deleting isolated vertices, it is linear, every hyperedge-node of its Levi graph is incident with a bridge, and every Berge cycle has even length.",
+          "title": "Erdős Problem 593 on obligatory finite triple systems",
+          "value": "The Levi-graph criterion fixes an explicit answer for every finite input and permits checking both directions of the classification."
+        },
+        "zh": {
+          "statement": "一个有限三元组系出现在每个色数不可数的三元组系中，当且仅当删去孤立顶点后，它是线性的、其 Levi 图中的每个超边节点都与一条桥关联，并且它的每个 Berge 环长度均为偶数。",
+          "title": "Erdős 第 593 题的必现有限三元组系分类",
+          "value": "Levi 图判据对每个有限输入给出明确答案，可核验分类的两个方向。"
+        }
+      }
+    }
+  }
 }
